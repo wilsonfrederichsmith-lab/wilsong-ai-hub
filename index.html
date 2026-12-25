@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wilson Labs | AI Apps Built by Wilson</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    body {
+      background: radial-gradient(circle at top, #0f2342 0%, #060e1a 70%);
+      color: #f8fafc;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 60px 20px;
+    }
+    .badge {
+      background: rgba(212, 175, 55, 0.15);
+      border: 1px solid #d4af37;
+      color: #facc15;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: 2.8rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      text-align: center;
+      margin-bottom: 12px;
+    }
+    h1 span { color: #d4af37; }
+    .subtitle {
+      color: #94a3b8;
+      font-size: 1.1rem;
+      max-width: 560px;
+      text-align: center;
+      line-height: 1.6;
+      margin-bottom: 48px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 24px;
+      width: 100%;
+      max-width: 1000px;
+    }
+    .card {
+      background: #0d1b30;
+      border: 1px solid #1e3a5f;
+      border-radius: 16px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: #d4af37;
+    }
+    .tag {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #d4af37;
+      margin-bottom: 10px;
+    }
+    .card h2 {
+      font-size: 1.45rem;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+    .card p {
+      color: #cbd5e1;
+      font-size: 0.95rem;
+      line-height: 1.55;
+      margin-bottom: 24px;
+    }
+    .btn {
+      display: inline-block;
+      text-align: center;
+      text-decoration: none;
+      background: linear-gradient(135deg, #d4af37 0%, #b48a1e 100%);
+      color: #060e1a;
+      font-weight: 700;
+      padding: 12px 18px;
+      border-radius: 10px;
+      transition: opacity 0.2s ease;
+    }
+    .btn:hover { opacity: 0.9; }
+    .note {
+      margin-top: 40px;
+      color: #64748b;
+      font-size: 0.85rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="badge">Built from scratch at age 13</div>
+  <h1>Wilson <span>Labs</span></h1>
+  <p class="subtitle">Welcome to my AI app portfolio. Test out my custom-built AI tools below—built with Python, Gradio, and Groq.</p>
+
+  <div class="grid">
+    <!-- App 1: style.ai -->
+    <div class="card">
+      <div>
+        <div class="tag">Vision AI • Fashion</div>
+        <h2>style.ai</h2>
+        <p>Upload a photo of your outfit or sneakers to get an instant fit rating out of 10, color breakdown, and matching style ideas.</p>
+      </div>
+      <a class="btn" href="https://onrender.com" target="_blank">Launch style.ai →</a>
+    </div>
+
+    <!-- App 2: Wilson.ai -->
+    <div class="card">
+      <div>
+        <div class="tag">Multimodal • Chat</div>
+        <h2>Wilson.ai</h2>
+        <p>All-in-one AI assistant with chat memory, image vision, and 4 switchable modes: Serious Assistant, Friend, Code Partner, and Debate Mode.</p>
+      </div>
+      <a class="btn" href="https://onrender.com" target="_blank">Launch Wilson.ai →</a>
+    </div>
+
+    <!-- App 3: Wilson's Homework Helper -->
+    <div class="card">
+      <div>
+        <div class="tag">Education • Study</div>
+        <h2>Wilson's Homework Helper</h2>
+        <p>Step-by-step AI tutor across Math, Science, History, and English with "Explain Like I'm 10" and practice quiz modes.</p>
+      </div>
+      <a class="btn" href="https://onrender.com" target="_blank">Launch Tutor →</a>
+    </div>
+  </div>
+
+  <p class="note">Tip: Apps run on free cloud servers—if an app is asleep, give it ~25 seconds to wake up on first click!</p>
+</body>
+</html>
